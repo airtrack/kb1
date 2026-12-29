@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F4F8"/>
+    </linearGradient>
+    <linearGradient id="chassis" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F4F6FA"/>
+      <stop offset="100%" stop-color="#E2E7F0"/>
+    </linearGradient>
+    <linearGradient id="keycap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EBEEF4"/>
+    </linearGradient>
+    <radialGradient id="knobOuter" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#E6EBF3"/>
+      <stop offset="100%" stop-color="#C9D2E0"/>
+    </radialGradient>
+    <radialGradient id="knobInner" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDF1F7"/>
+    </radialGradient>
+    <linearGradient id="accentGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp white macOS squircle background -->
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#bg)"/>
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="none" stroke="#0F172A" stroke-opacity="0.09" stroke-width="6"/>
+
+  <!-- Soft ground shadow beneath the white KB1 body -->
+  <rect x="150" y="336" width="724" height="392" rx="68" fill="#0F172A" fill-opacity="0.10"/>
+  <rect x="146" y="326" width="732" height="392" rx="68" fill="#0F172A" fill-opacity="0.06"/>
+
+  <!-- White KB1 Body -->
+  <rect x="144" y="316" width="736" height="392" rx="68" fill="url(#chassis)" stroke="#CBD5E1" stroke-width="6"/>
+  <rect x="150" y="322" width="724" height="380" rx="62" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="4"/>
+
+  <!-- Subtle RGB underglow bar -->
+  <rect x="196" y="654" width="632" height="14" rx="7" fill="url(#accentGlow)" opacity="0.9"/>
+
+  <!-- Key 1 (White keycap + subtle shadow) -->
+  <rect x="188" y="408" width="128" height="176" rx="28" fill="#94A3B8" fill-opacity="0.22"/>
+  <rect x="188" y="398" width="128" height="176" rx="28" fill="url(#keycap)" stroke="#CBD5E1" stroke-width="5"/>
+  <path d="M266 464 L236 486 L266 508 Z" fill="#334155"/>
+  <rect x="228" y="464" width="8" height="44" rx="3" fill="#334155"/>
+
+  <!-- Key 2 -->
+  <rect x="336" y="408" width="128" height="176" rx="28" fill="#94A3B8" fill-opacity="0.22"/>
+  <rect x="336" y="398" width="128" height="176" rx="28" fill="url(#keycap)" stroke="#CBD5E1" stroke-width="5"/>
+  <path d="M380 464 L424 486 L380 508 Z" fill="#334155"/>
+
+  <!-- Key 3 -->
+  <rect x="484" y="408" width="128" height="176" rx="28" fill="#94A3B8" fill-opacity="0.22"/>
+  <rect x="484" y="398" width="128" height="176" rx="28" fill="url(#keycap)" stroke="#CBD5E1" stroke-width="5"/>
+  <path d="M532 464 L562 486 L532 508 Z" fill="#334155"/>
+  <rect x="562" y="464" width="8" height="44" rx="3" fill="#334155"/>
+
+  <!-- Silver-White Rotary Knob -->
+  <circle cx="748" cy="496" r="106" fill="#94A3B8" fill-opacity="0.24"/>
+  <circle cx="748" cy="486" r="106" fill="url(#knobOuter)" stroke="#B8C4D4" stroke-width="5"/>
+  <circle cx="748" cy="486" r="78" fill="url(#knobInner)" stroke="#CBD5E1" stroke-width="4"/>
+  <!-- Knob position notch -->
+  <rect x="742" y="422" width="12" height="32" rx="6" fill="#38BDF8"/>
+</svg>
